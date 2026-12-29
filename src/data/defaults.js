@@ -2,7 +2,7 @@
 import { ROOMS, GALLERY, UI } from "./oldContent";
 import { SITE } from "../siteConfig";
 export default {
-  site: { name: SITE.name, phone: SITE.phoneDisplay, email: SITE.email, address: SITE.address, mapQuery: SITE.mapQuery, footerCredit: "Designed by Dzitalinfo", facebook: "", instagram: "", youtube: "" },
+  site: { name: SITE.name, phone: SITE.phoneDisplay, email: SITE.email, address: SITE.address, mapQuery: SITE.mapQuery, footerCredit: "Designed by Dzitalinfo", logo: "/logo.png", facebook: "", instagram: "", youtube: "" },
   policies: [["terms", "Terms & Conditions"], ["privacy", "Privacy Policy"], ["refund", "Cancellation & Refund Policy"], ["delivery", "Food Delivery Policy"], ["booking", "Room Booking Policy"]].map(([id, title]) => ({ id, title, body: "" })),
   links: { selfOrder: "", selfBooking: "" },
   home: { title: UI.heroTitle.en, titleHi: UI.heroTitle.hi, text: UI.heroSub.en, textHi: UI.heroSub.hi, slides: ["hero", "gallery-3", "gallery-4", "room-2"].map((n) => ({ image: `/images/${n}.webp` })) },
