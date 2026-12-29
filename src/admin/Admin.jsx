@@ -33,7 +33,8 @@ function ImageField({ value, onChange, password, say }) {
 }
 
 function Field({ name, value, sample, onChange, ...rest }) {
-  if (name === "image") return <ImageField value={value} onChange={onChange} {...rest} />;
+  if (name === "logo") return <div className="adm-logo"><h3>Logo</h3><ImageField value={value} onChange={onChange} {...rest} /></div>;
+  if (name === "image" || name === "logo") return <ImageField value={value} onChange={onChange} {...rest} />;
   if (Array.isArray(value)) return (
     <div className="adm-list">
       <button type="button" className="btn btn-gold" onClick={() => onChange([Object.fromEntries(Object.keys(sample[0]).map((k) => [k, ""])), ...value])}>+ Add new</button>

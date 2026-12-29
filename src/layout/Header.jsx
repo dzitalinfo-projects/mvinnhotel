@@ -24,7 +24,7 @@ export default function Header() {
   return (
     <header className="nav solid">
       <div className="wrap nav-in">
-        <Link to="/" className="brand">{site.name}</Link>
+        <Link to="/" className="brand">{site.logo && <img className="brand-logo" src={site.logo} alt="" />}{site.name}</Link>
         <nav className={`nav-links ${open ? "open" : ""}`}>
           {LINKS.map(([to, en, hi]) => admin
             ? <Link key={to} to={`/admin?tab=${EDIT[to]}`} className={tab === EDIT[to] ? "active" : ""} onClick={() => setOpen(false)}>{t({ en, hi })}</Link>
